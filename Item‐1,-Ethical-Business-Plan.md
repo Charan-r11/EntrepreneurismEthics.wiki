@@ -1,9 +1,7 @@
 # A. Company Name: 
-FinBuddy
+### FinBuddy
 
-
-
-
+![](https://github.com/Charan-r11/EntrepreneurismEthics/blob/main/FinBuddyLogo.png)
 
 
 ## B. Long-Term Vision Statement: 
