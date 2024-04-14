@@ -14,7 +14,7 @@ At FinBuddy, our Ethics Policy is designed to uphold the highest standards of in
 
 6. Labor Ethics: At FinBuddy, we advocate for the fair treatment of all employees, including those engaged through third-party contracts. We adhere to fair labor practices and respect workers' rights, ensuring that all team members are treated with dignity and fairness. Our labor ethics policy covers equitable pay, safe working conditions, and the right to collective bargaining, reflecting our commitment to ethical labor practices.
 
-## B. Board Selection Rationale:**
+## B. Board Members:
 
 The selection of Timnit Gebru, Tristan Harris, and Shoshana Zuboff for our board of directors is informed by their significant contributions to ethics in technology.
 
