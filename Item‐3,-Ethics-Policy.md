@@ -19,9 +19,11 @@ At FinBuddy, our Ethics Policy is designed to uphold the highest standards of in
 The selection of Timnit Gebru, Tristan Harris, and Shoshana Zuboff for our board of directors is informed by their significant contributions to ethics in technology.
 
 
-![](https://github.com/Charan-r11/EntrepreneurismEthics/blob/main/Timnit%20Gebru.jpeg)
+## ![](https://github.com/Charan-r11/EntrepreneurismEthics/blob/main/Timnit%20Gebru.jpeg)
 1. Timnit Gebru is renowned for her work on fairness in AI, bringing a critical perspective on the ethical development and implementation of artificial intelligence technologies. Her experience will guide FinBuddy in maintaining ethical AI practices.
 
+
+## ![](https://github.com/Charan-r11/EntrepreneurismEthics/blob/main/Tristan%20Harris.jpeg)
 2. Tristan Harris has been a vocal advocate for ethical technology design, focusing on how technology shapes human behavior and societal structures. His insights will help ensure that FinBuddy’s products enhance user well-being without compromising ethical standards.
 
 3. Shoshana Zuboff has extensively explored the challenges of privacy and the commodification of personal data in the digital age. Her expertise is crucial for navigating the complexities of data privacy and helping to set a course that respects user autonomy and promotes data transparency.
