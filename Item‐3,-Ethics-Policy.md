@@ -1,8 +1,8 @@
-At FinBuddy, our Ethics Policy is designed to uphold the highest standards of integrity and ethical practice in all aspects of our operations. 
+Our Ethics Policy at FinBuddy is intended to maintain the greatest levels of morality and integrity in every aspect of our business operations. 
 
 ## A. Core Items form the foundation of this policy:
 
-1. Data Privacy and Security: We prioritize the protection of the personal and financial information of our users above all. This commitment is reflected in our use of state-of-the-art encryption technologies and robust security protocols. Regular security assessments are conducted to identify and mitigate potential vulnerabilities, ensuring that user data remains secure from unauthorized access and breaches. Our commitment to data security is unwavering as we recognize the trust placed in us to safeguard sensitive information.
+1. Data privacy and security: The safety of our users' money and personal information is our top priority. We employ cutting-edge encryption technology and strong security procedures as a reflection of our dedication. To keep user data safe from breaches and unwanted access, regular security assessments are carried out to find and address possible vulnerabilities. Since you have put your faith in us to protect sensitive information, we will always be committed to data security.
 
 2. Transparency: Transparency is a cornerstone of our operations at FinBuddy. We believe that users should have a clear understanding of how their data is collected, used, and protected. Detailed explanations of our algorithms and data usage policies are readily available, enabling users to make informed decisions about their engagement with our platform. This transparency extends to the openness of our business practices and internal processes, ensuring that all stakeholders are well-informed about our operations.
 
