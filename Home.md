@@ -12,8 +12,5 @@ How community help and financial education from FinBuddy promote social well-bei
 the guiding principles and culture of FinBuddy that guide what we do.
 Our users have exciting prospects ahead of them.
 
-## 🔹 Connect with Us:
-Subscribe to our channel to receive more financial revolution ideas, updates, and advice on handling your own money. Do you have any comments or inquiries? Please leave a comment below or get in touch with us on our social media pages.
-
 ## 🔺YouTube Link: 
 https://youtu.be/HlShSKaLNCU?si=GmbFsCKq3BbdFEGK
