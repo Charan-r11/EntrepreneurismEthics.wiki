@@ -14,3 +14,28 @@ Our users have exciting prospects ahead of them.
 
 ## 🔺YouTube Link: 
 https://youtu.be/HlShSKaLNCU?si=GmbFsCKq3BbdFEGK
+
+
+    +-------------------------+
+    |     BiblioConnect       |
+    +-------------------------+
+                |
+           <<include>>
+    +-------------------------+
+    |       Browse Books       |
+    +-------------------------+
+                |
+           <<include>>
+    +-------------------------+
+    |  Manage Profile         |
+    +-------------------------+
+                |
+           <<include>>
+    +-------------------------+
+    | Participate in Discussions |
+    +-------------------------+
+                |
+           <<include>>
+    +-------------------------+
+    |  Attend Events/Meetups  |
+    +-------------------------+
