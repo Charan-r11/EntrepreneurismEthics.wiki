@@ -11,6 +11,3 @@ Our goal is to streamline and unify financial management in the long run.
 How community help and financial education from FinBuddy promote social well-being.
 the guiding principles and culture of FinBuddy that guide what we do.
 Our users have exciting prospects ahead of them.
-
-## 🔺YouTube Link: 
-https://youtu.be/HlShSKaLNCU?si=GmbFsCKq3BbdFEGK
